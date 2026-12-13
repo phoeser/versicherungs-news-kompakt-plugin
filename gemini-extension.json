@@ -1,0 +1,12 @@
+{
+  "name": "versicherungs-news-kompakt",
+  "version": "1.0.0",
+  "description": "Versicherer-Datenbank von Versicherungs News Kompakt: Steckbriefe der Versicherer in Deutschland, jede Zahl mit Quelle.",
+  "mcpServers": {
+    "versicherungs-news-kompakt": {
+      "httpUrl": "https://mcp.versicherungs-news-kompakt.de/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

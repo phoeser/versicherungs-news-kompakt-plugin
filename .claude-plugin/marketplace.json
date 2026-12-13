@@ -1,0 +1,11 @@
+{
+  "name": "versicherungs-news-kompakt",
+  "owner": { "name": "Paul Höser", "url": "https://versicherungs-news-kompakt.de" },
+  "plugins": [
+    {
+      "name": "versicherungs-news-kompakt",
+      "source": "./",
+      "description": "Versicherer-Datenbank von Versicherungs News Kompakt als MCP-Server mit Skill und Befehlen."
+    }
+  ]
+}

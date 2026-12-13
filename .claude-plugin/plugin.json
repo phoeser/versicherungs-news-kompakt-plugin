@@ -1,0 +1,10 @@
+{
+  "name": "versicherungs-news-kompakt",
+  "version": "1.0.0",
+  "description": "Versicherer-Datenbank von Versicherungs News Kompakt: Steckbriefe der Versicherungsgruppen in Deutschland mit Sparten, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis – jede Zahl mit Geschäftsjahr und Quelle.",
+  "author": { "name": "Paul Höser · Versicherungs News Kompakt", "url": "https://versicherungs-news-kompakt.de" },
+  "homepage": "https://versicherungs-news-kompakt.de/versicherer/",
+  "repository": "https://github.com/phoeser/versicherungs-news-kompakt-plugin",
+  "license": "MIT",
+  "keywords": ["versicherung", "versicherer", "versicherungswirtschaft", "bafin", "mcp", "deutschland"]
+}
