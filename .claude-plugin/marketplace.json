@@ -1,6 +1,9 @@
 {
   "name": "versicherungs-news-kompakt",
-  "owner": { "name": "Paul Höser", "url": "https://versicherungs-news-kompakt.de" },
+  "owner": {
+    "name": "Paul Höser",
+    "url": "https://versicherungs-news-kompakt.de"
+  },
   "plugins": [
     {
       "name": "versicherungs-news-kompakt",

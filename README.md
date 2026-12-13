@@ -20,7 +20,15 @@ gemini extensions install https://github.com/phoeser/versicherungs-news-kompakt-
 
 ## Werkzeuge
 
-`vnk_versicherer_suche`, `vnk_versicherer`, `vnk_ranking`, `vnk_vergleich`, `vnk_markt`, `vnk_zitierregeln`
+17 Werkzeuge, alle nur lesend:
+
+- Konzerne: `vnk_versicherer_suche`, `vnk_versicherer`, `vnk_ranking`, `vnk_vergleich`, `vnk_markt`
+- Einzelgesellschaften (alle rund 540 laut BaFin): `vnk_gesellschaft_suche`, `vnk_gesellschaft`, `vnk_gesellschaften_vergleich`, `vnk_gruppe_gesellschaften`
+- Sparten und Markt: `vnk_spartenvergleich`, `vnk_kennzahl_ranking`, `vnk_marktwerte`, `vnk_wachstum`, `vnk_regional`
+- Beschwerden: `vnk_beschwerden`
+- Regeln: `vnk_zitierregeln`, `vnk_kennzahlen_definitionen`
+
+Befehle: `/versicherer`, `/versicherer-ranking`, `/gesellschaft`, `/sparte`
 
 ## Befehle (Claude Code)
 
