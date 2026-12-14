@@ -18,5 +18,7 @@
     "deutschland"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://versicherungs-news-kompakt.de/datenschutz/"
+  "privacyPolicyUrl": "https://versicherungs-news-kompakt.de/datenschutz/",
+  "supportUrl": "https://github.com/phoeser/versicherungs-news-kompakt-plugin/issues",
+  "documentationUrl": "https://versicherungs-news-kompakt.de/versicherer/daten/"
 }
