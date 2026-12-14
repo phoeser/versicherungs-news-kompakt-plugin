@@ -16,5 +16,7 @@
     "bafin",
     "mcp",
     "deutschland"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://versicherungs-news-kompakt.de/datenschutz/"
 }
