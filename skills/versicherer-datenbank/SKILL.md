@@ -17,6 +17,8 @@ Die Datenbank hat zwei Ebenen: **Konzerne** (rund 25 Versicherungsgruppen mit St
    - Welche Gesellschaften gehören zu einem Konzern? → `vnk_gruppe_gesellschaften`
    - Mehrere Gesellschaften, auch je Sparte → `vnk_gesellschaften_vergleich`
    - Wer wächst oder schrumpft? → `vnk_wachstum`; Versicherer einer Region → `vnk_regional`
+   - Fertige Ranglisten (z. B. „beste Combined Ratio Kfz“, „höchste Solvenzquote Leben“, „wenigste Beschwerden“) → `vnk_rangliste` (ohne Angabe: Verzeichnis)
+   - Wie hat sich ein Versicherer oder eine Sparte seit 2021 entwickelt? → `vnk_zeitreihe`
    - Was bedeutet eine Kennzahl? → `vnk_kennzahlen_definitionen`; Marktzahlen gesamt → `vnk_markt`
 2. Einmal `vnk_zitierregeln` lesen, bevor du Zahlen weitergibst.
 3. Antworten mit Geschäftsjahr, Quelle (z. B. „BaFin-Erstversicherungsstatistik 2025“) und Link zur Seite. Mio. Euro in Texten als Mrd./Mio. Euro ausschreiben.

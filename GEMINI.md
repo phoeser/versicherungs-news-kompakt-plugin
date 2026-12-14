@@ -5,6 +5,7 @@ Nutze die Werkzeuge des MCP-Servers `versicherungs-news-kompakt`, wenn es um Ver
 - Konzerne: `vnk_versicherer_suche`, `vnk_ranking`, `vnk_versicherer`, `vnk_vergleich`, `vnk_markt`.
 - Einzelgesellschaften (BaFin-Kennzahlen wie Combined Ratio, Kostenquoten, Storno, Beschwerden): `vnk_gesellschaft_suche`, `vnk_gesellschaft`, `vnk_gesellschaften_vergleich`, `vnk_gruppe_gesellschaften`.
 - Sparten: `vnk_spartenvergleich`, `vnk_kennzahl_ranking`, `vnk_marktwerte`, `vnk_wachstum`, `vnk_regional`, `vnk_beschwerden`, `vnk_kennzahlen_definitionen`.
+- Ranglisten und Entwicklung: `vnk_rangliste` (fertige Ranglisten der Website), `vnk_zeitreihe` (2021 bis 2025).
 - Quoten nur innerhalb derselben Art bzw. Sparte vergleichen.
 - Beträge sind in Mio. Euro gespeichert. Immer Geschäftsjahr und Quelle nennen und auf den Steckbrief verlinken.
 - Werte mit `null` sind nicht veröffentlicht oder noch nicht belegt: als offen benennen, nie schätzen.
