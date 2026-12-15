@@ -1,7 +1,7 @@
 {
   "name": "versicherungs-news-kompakt",
-  "version": "1.2.0",
-  "description": "Versicherer-Datenbank (Konzerne und alle rund 540 Einzelgesellschaften) von Versicherungs News Kompakt: Steckbriefe der Versicherungsgruppen in Deutschland mit Sparten, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis – jede Zahl mit Geschäftsjahr und Quelle.",
+  "version": "1.3.0",
+  "description": "Versicherer-Datenbank (Konzerne und alle rund 540 Einzelgesellschaften) von Versicherungs News Kompakt: Steckbriefe der Versicherungsgruppen in Deutschland mit Sparten, Beitragseinnahmen, Wachstum, Kunden, Mitarbeitenden und Ergebnis – jede Zahl mit Geschäftsjahr und Quelle. Dazu der AVB-Check: Versicherungsbedingungen der Tarife mit dem VNK-Bedingungsscore, jede Regelung mit Fundstelle.",
   "author": {
     "name": "Paul Höser · Versicherungs News Kompakt",
     "url": "https://versicherungs-news-kompakt.de"
@@ -15,7 +15,8 @@
     "versicherungswirtschaft",
     "bafin",
     "mcp",
-    "deutschland"
+    "deutschland",
+    "avb"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://versicherungs-news-kompakt.de/datenschutz/",
