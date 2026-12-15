@@ -28,6 +28,7 @@ gemini extensions install https://github.com/phoeser/versicherungs-news-kompakt-
 - Beschwerden: `vnk_beschwerden`
 - Ranglisten der Website (Combined Ratio je Sparte, Solvenz, Kosten, Beschwerden): `vnk_rangliste`
 - Entwicklung 2021 bis 2025 je Gesellschaft oder Markt: `vnk_zeitreihe`
+- AVB-Check (Versicherungsbedingungen mit VNK-Bedingungsscore, jede Regelung mit Fundstelle): `vnk_avb_sparten`, `vnk_avb_kriterien`, `vnk_avb_tarif`, `vnk_avb_suche`, `vnk_avb_vergleich`, `vnk_avb_rangliste`; Befehl `/avb-check`
 - Regeln: `vnk_zitierregeln`, `vnk_kennzahlen_definitionen`
 
 Befehle: `/versicherer`, `/versicherer-ranking`, `/gesellschaft`, `/sparte`, `/rangliste`, `/entwicklung`
