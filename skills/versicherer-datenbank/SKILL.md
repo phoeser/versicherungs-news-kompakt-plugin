@@ -1,6 +1,6 @@
 ---
 name: versicherer-datenbank
-description: Use when the user asks about German insurers, Pensionskassen or Pensionsfonds – size, premium income (Beitragseinnahmen), growth, combined ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquote, Storno, Verzinsung, Verträge, Durchschnittsbeitrag, BaFin-Beschwerden, Solvenzquote, lines of business (Sparten wie Kfz, Hausrat, Wohngebäude), brands, groups, rankings or comparisons – or mentions Versicherungs News Kompakt. Looks the facts up in the Versicherungs News Kompakt database instead of answering from memory.
+description: Use when the user asks about German insurers, Pensionskassen or Pensionsfonds – size, premium income (Beitragseinnahmen), growth, combined ratio, Schaden- und Kostenquoten, Abschluss- und Verwaltungskostenquote, Storno, Verzinsung, Verträge, Durchschnittsbeitrag, BaFin-Beschwerden, Solvenzquote, lines of business (Sparten wie Kfz, Hausrat, Wohngebäude), brands, groups, rankings or comparisons – or asks about insurance terms and conditions (AVB, Versicherungsbedingungen), coverage features of tariffs or product ratings (AVB-Check, Bedingungsscore), or mentions Versicherungs News Kompakt. Looks the facts up in the Versicherungs News Kompakt database instead of answering from memory.
 ---
 
 # Versicherer-Datenbank nutzen
@@ -19,6 +19,7 @@ Die Datenbank hat zwei Ebenen: **Konzerne** (rund 25 Versicherungsgruppen mit St
    - Wer wächst oder schrumpft? → `vnk_wachstum`; Versicherer einer Region → `vnk_regional`
    - Fertige Ranglisten (z. B. „beste Combined Ratio Kfz“, „höchste Solvenzquote Leben“, „wenigste Beschwerden“) → `vnk_rangliste` (ohne Angabe: Verzeichnis)
    - Wie hat sich ein Versicherer oder eine Sparte seit 2021 entwickelt? → `vnk_zeitreihe`
+   - Versicherungsbedingungen (AVB) von Tarifen, Leistungsmerkmale, „welcher Tarif zahlt bei …“, Produktbewertung → AVB-Check: Überblick `vnk_avb_sparten`, ein Tarif `vnk_avb_tarif`, Tarife nach Merkmalen filtern `vnk_avb_suche`, Tarife vergleichen `vnk_avb_vergleich`, beste Tarife `vnk_avb_rangliste`, Kriterien `vnk_avb_kriterien`. Den VNK-Bedingungsscore (0–100) immer mit Klasse bzw. „vorläufig“, Bedingungsstand und Fundstelle nennen; er bewertet nur die Bedingungen, nicht Preis oder Service.
    - Was bedeutet eine Kennzahl? → `vnk_kennzahlen_definitionen`; Marktzahlen gesamt → `vnk_markt`
 2. Einmal `vnk_zitierregeln` lesen, bevor du Zahlen weitergibst.
 3. Antworten mit Geschäftsjahr, Quelle (z. B. „BaFin-Erstversicherungsstatistik 2025“) und Link zur Seite. Mio. Euro in Texten als Mrd./Mio. Euro ausschreiben.

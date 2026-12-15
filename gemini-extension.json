@@ -1,6 +1,6 @@
 {
   "name": "versicherungs-news-kompakt",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Versicherer-Datenbank (Konzerne und alle rund 540 Einzelgesellschaften) von Versicherungs News Kompakt: Steckbriefe der Versicherer in Deutschland, jede Zahl mit Quelle.",
   "mcpServers": {
     "versicherungs-news-kompakt": {
