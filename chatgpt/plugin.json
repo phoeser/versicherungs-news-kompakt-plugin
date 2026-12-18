@@ -45,8 +45,64 @@
         "privacyPolicyURL": "https://versicherungs-news-kompakt.de/datenschutz/",
         "termsOfServiceURL": "https://versicherungs-news-kompakt.de/nutzungsbedingungen/",
         "brandColor": "#8B6CFF",
-        "composerIcon": "./assets/logo.png",
-        "logo": "./assets/logo.png"
+        "composerIcon": "./assets/logo.svg",
+        "logo": "./assets/logo.svg"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Best personal liability tariffs by policy terms",
+              "prompt": "Which German personal liability (Privathaftpflicht) tariffs have the best policy terms?",
+              "tools_triggered": "vnk_avb_rangliste",
+              "expected_behavior": "Returns a ranked list of tariffs with the VNK condition score (0-100), class, provider and a link, and notes that the score rates policy wording only, not price."
+            },
+            {
+              "description": "Compare two tariffs",
+              "prompt": "Compare the policy terms of HUK-COBURG Classic and ADAC Exklusiv personal liability insurance.",
+              "tools_triggered": "vnk_avb_vergleich",
+              "expected_behavior": "Shows both tariffs side by side with their scores and the criteria where they differ, each with the clause reference and terms date."
+            },
+            {
+              "description": "Key figures of one insurer",
+              "prompt": "How is HUK-COBURG Allgemeine doing? Show premiums, growth and combined ratio.",
+              "tools_triggered": "vnk_gesellschaft",
+              "expected_behavior": "Gives 2025 premiums, change vs. 2024, combined ratio by line compared with the market, BaFin complaints, the source BaFin statistics and a link."
+            },
+            {
+              "description": "Fewest complaints in motor insurance",
+              "prompt": "Which German motor insurers have the fewest BaFin complaints?",
+              "tools_triggered": "vnk_beschwerden",
+              "expected_behavior": "Ranks motor insurers by BaFin complaints per 100,000 contracts with the market average and the minimum portfolio size used."
+            },
+            {
+              "description": "Largest insurance groups",
+              "prompt": "Rank the largest German insurance groups by premium income.",
+              "tools_triggered": "vnk_ranking",
+              "expected_behavior": "Lists the top groups with premiums in EUR bn and growth, plus the method note (sum of German primary insurers per BaFin)."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated creative writing",
+              "prompt": "Write a short poem about winter."
+            },
+            {
+              "description": "Unrelated weather question",
+              "prompt": "What will the weather be in Munich tomorrow?"
+            },
+            {
+              "description": "Unrelated booking task",
+              "prompt": "Book me a flight from Berlin to Rome next Friday."
+            }
+          ]
+        },
+        "demo_recording_url": "https://versicherungs-news-kompakt.de/demo/chatgpt-app.mp4",
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments. It only returns published information about German insurers and insurance terms."
+      },
+      "publication": {
+        "release_notes": "First release. Read-only access to the Versicherungs News Kompakt database: key figures for all ~540 German insurance companies (BaFin statistics 2021-2025) and the AVB-Check, which rates the policy wording of several hundred German insurance tariffs with the VNK condition score (0-100). No account, no personal data, no purchases."
       }
     }
   }
