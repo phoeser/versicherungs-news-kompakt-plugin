@@ -1,0 +1,53 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "versicherungs-news-kompakt",
+  "version": "1.0.0",
+  "description": "Versicherer- und AVB-Datenbank von Versicherungs News Kompakt: Kennzahlen aller rund 540 Versicherungsgesellschaften in Deutschland (BaFin-Statistik 2021–2025) und der AVB-Check mit dem VNK-Bedingungsscore für die Versicherungsbedingungen hunderter Tarife. Jede Zahl mit Quelle und Stand.",
+  "author": {
+    "name": "Paul Höser",
+    "url": "https://versicherungs-news-kompakt.de"
+  },
+  "homepage": "https://versicherungs-news-kompakt.de/avb/datenbank/",
+  "repository": "https://github.com/phoeser/versicherungs-news-kompakt-plugin",
+  "license": "MIT",
+  "keywords": [
+    "versicherung",
+    "versicherer",
+    "avb",
+    "versicherungsbedingungen",
+    "bafin",
+    "tarifvergleich",
+    "deutschland"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Versicherungs News Kompakt",
+        "shortDescription": "Versicherer und AVB-Vergleich",
+        "longDescription": "Fakten zur deutschen Versicherungswirtschaft direkt im Chat, aus der offenen Datenbank von Versicherungs News Kompakt.\n\nVersicherer: Kennzahlen aller rund 540 Versicherungsgesellschaften in Deutschland laut BaFin-Statistik, von 2021 bis 2025. Beitragseinnahmen, Wachstum, Combined Ratio je Sparte, Schaden- und Kostenquoten, Solvenzquote und BaFin-Beschwerden je 100.000 Verträge. Dazu Steckbriefe der großen Versicherungsgruppen, fertige Ranglisten und Spartenvergleiche, etwa für Kfz, Hausrat oder Wohngebäude.\n\nAVB-Check: Die Versicherungsbedingungen hunderter Tarife aus Sparten wie Privathaftpflicht, Hausrat, Wohngebäude, Unfall, Rechtsschutz, Kfz, Risikoleben, Berufsunfähigkeit und Krankenzusatz, ausgewertet nach einem offenen Kriterienkatalog. Jeder Tarif bekommt den VNK-Bedingungsscore von 0 bis 100 und eine Klasse, jede Regelung mit Fundstelle und Bedingungsstand. Tarife lassen sich filtern, vergleichen und nach Score sortieren.\n\nNur lesend, ohne Konto, ohne Werbung. Die Daten stehen unter CC BY 4.0. Alle Angaben sind Information, keine Versicherungsberatung; der Score bewertet nur den Wortlaut der Bedingungen, nicht Preis oder Service.",
+        "developerName": "Paul Höser · Versicherungs News Kompakt",
+        "category": "Data & Analytics",
+        "capabilities": [
+          "Kennzahlen jeder Versicherungsgesellschaft in Deutschland",
+          "Ranglisten nach Combined Ratio, Solvenz, Kosten, Beschwerden",
+          "Sparten vergleichen (Kfz, Hausrat, Wohngebäude, Leben, Kranken)",
+          "Entwicklung 2021 bis 2025",
+          "Versicherungsbedingungen (AVB) von Tarifen prüfen",
+          "Tarife nach Bedingungsscore vergleichen und filtern"
+        ],
+        "defaultPrompt": [
+          "Welche Privathaftpflicht-Tarife haben die besten Bedingungen?",
+          "Wie steht die HUK-COBURG Allgemeine im Kfz-Markt da?",
+          "Welche Versicherer haben die wenigsten BaFin-Beschwerden?"
+        ],
+        "websiteURL": "https://versicherungs-news-kompakt.de/avb/datenbank/",
+        "supportURL": "https://github.com/phoeser/versicherungs-news-kompakt-plugin/issues",
+        "privacyPolicyURL": "https://versicherungs-news-kompakt.de/datenschutz/",
+        "termsOfServiceURL": "https://versicherungs-news-kompakt.de/nutzungsbedingungen/",
+        "brandColor": "#8B6CFF",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
