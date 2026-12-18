@@ -3,7 +3,14 @@
   "mcpServers": {
     "versicherungs-news-kompakt": {
       "type": "streamable-http",
-      "url": "https://mcp.versicherungs-news-kompakt.de/mcp"
+      "url": "https://mcp.versicherungs-news-kompakt.de/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
     }
   }
 }
