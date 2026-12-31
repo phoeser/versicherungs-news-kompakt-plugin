@@ -10,7 +10,7 @@ Die Datenbank hat zwei Ebenen: **Konzerne** (rund 25 Versicherungsgruppen mit St
 1. Passendes Werkzeug wählen:
    - Konzern, Marke, Leitung, Kunden, Mitarbeitende → `vnk_versicherer`; Konzerne suchen → `vnk_versicherer_suche`; Konzern-Ranking → `vnk_ranking`; Konzerne vergleichen → `vnk_vergleich`
    - Eine Gesellschaft mit allen Kennzahlen (z. B. „HUK-COBURG Allgemeine“, „DKV“) → `vnk_gesellschaft`; Gesellschaften finden → `vnk_gesellschaft_suche`
-   - Alle Anbieter einer Sparte nebeneinander (Kfz-Haftpflicht, Kasko, Hausrat, Wohngebäude, Leben, Kranken …) → `vnk_spartenvergleich`
+   - Alle Anbieter einer Sparte nebeneinander (Kfz-Haftpflicht, Kasko, Hausrat, Wohngebäude, Leben …) → `vnk_spartenvergleich`
    - Wer ist am günstigsten/besten bei einer Kennzahl? → `vnk_kennzahl_ranking` (immer mit Sparte, Mindestgröße beachten)
    - Marktdurchschnitt einer Sparte → `vnk_marktwerte`
    - Beschwerden bei der BaFin → `vnk_beschwerden`

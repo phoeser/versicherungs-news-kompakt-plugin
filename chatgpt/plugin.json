@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "versicherungs-news-kompakt",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Versicherer- und AVB-Datenbank von Versicherungs News Kompakt: Kennzahlen aller rund 540 Versicherungsgesellschaften in Deutschland (BaFin-Statistik 2021–2025) und der AVB-Check mit dem VNK-Bedingungsscore für die Versicherungsbedingungen hunderter Tarife. Jede Zahl mit Quelle und Stand.",
   "author": {
     "name": "Paul Höser",
@@ -24,13 +24,13 @@
       "interface": {
         "displayName": "Versicherungs News Kompakt",
         "shortDescription": "Versicherer und AVB-Vergleich",
-        "longDescription": "Fakten zur deutschen Versicherungswirtschaft direkt im Chat, aus der offenen Datenbank von Versicherungs News Kompakt.\n\nVersicherer: Kennzahlen aller rund 540 Versicherungsgesellschaften in Deutschland laut BaFin-Statistik, von 2021 bis 2025. Beitragseinnahmen, Wachstum, Combined Ratio je Sparte, Schaden- und Kostenquoten, Solvenzquote und BaFin-Beschwerden je 100.000 Verträge. Dazu Steckbriefe der großen Versicherungsgruppen, fertige Ranglisten und Spartenvergleiche, etwa für Kfz, Hausrat oder Wohngebäude.\n\nAVB-Check: Die Versicherungsbedingungen hunderter Tarife aus Sparten wie Privathaftpflicht, Hausrat, Wohngebäude, Unfall, Rechtsschutz, Kfz, Risikoleben, Berufsunfähigkeit und Krankenzusatz, ausgewertet nach einem offenen Kriterienkatalog. Jeder Tarif bekommt den VNK-Bedingungsscore von 0 bis 100 und eine Klasse, jede Regelung mit Fundstelle und Bedingungsstand. Tarife lassen sich filtern, vergleichen und nach Score sortieren.\n\nNur lesend, ohne Konto, ohne Werbung. Die Daten stehen unter CC BY 4.0. Alle Angaben sind Information, keine Versicherungsberatung; der Score bewertet nur den Wortlaut der Bedingungen, nicht Preis oder Service.",
+        "longDescription": "Fakten zur deutschen Versicherungswirtschaft direkt im Chat, aus der offenen Datenbank von Versicherungs News Kompakt.\n\nVersicherer: Kennzahlen aller rund 540 Versicherungsgesellschaften in Deutschland laut BaFin-Statistik, von 2021 bis 2025. Beitragseinnahmen, Wachstum, Combined Ratio je Sparte, Schaden- und Kostenquoten, Solvenzquote und BaFin-Beschwerden je 100.000 Verträge. Dazu Steckbriefe der großen Versicherungsgruppen, fertige Ranglisten und Spartenvergleiche, etwa für Kfz, Hausrat oder Wohngebäude.\n\nAVB-Check: Die Versicherungsbedingungen hunderter Tarife aus Sparten wie Privathaftpflicht, Hausrat, Wohngebäude, Unfall, Rechtsschutz, Kfz, Risikoleben und Berufsunfähigkeit, ausgewertet nach einem offenen Kriterienkatalog. Jeder Tarif bekommt den VNK-Bedingungsscore von 0 bis 100 und eine Klasse, jede Regelung mit Fundstelle und Bedingungsstand. Tarife lassen sich filtern, vergleichen und nach Score sortieren. Kranken-, Pflege- und andere Gesundheitstarife sind in dieser App nicht enthalten.\n\nNur lesend, ohne Konto, ohne Werbung. Die Daten stehen unter CC BY 4.0. Alle Angaben sind Information, keine Versicherungsberatung; der Score bewertet nur den Wortlaut der Bedingungen, nicht Preis oder Service.",
         "developerName": "Paul Höser · Versicherungs News Kompakt",
         "category": "Data & Analytics",
         "capabilities": [
           "Kennzahlen jeder Versicherungsgesellschaft in Deutschland",
           "Ranglisten nach Combined Ratio, Solvenz, Kosten, Beschwerden",
-          "Sparten vergleichen (Kfz, Hausrat, Wohngebäude, Leben, Kranken)",
+          "Sparten vergleichen (Kfz, Hausrat, Wohngebäude, Leben)",
           "Entwicklung 2021 bis 2025",
           "Versicherungsbedingungen (AVB) von Tarifen prüfen",
           "Tarife nach Bedingungsscore vergleichen und filtern"
@@ -88,8 +88,8 @@
               "prompt": "Write a short poem about winter."
             },
             {
-              "description": "Unrelated weather question",
-              "prompt": "What will the weather be in Munich tomorrow?"
+              "description": "Health insurance plan comparison is out of scope (health and care tariffs are not part of this plugin)",
+              "prompt": "Which German dental supplemental insurance should I take out?"
             },
             {
               "description": "Unrelated booking task",
@@ -102,7 +102,7 @@
         "commerce_description": "This plugin does not sell products or process payments. It only returns published information about German insurers and insurance terms."
       },
       "publication": {
-        "release_notes": "First release. Read-only access to the Versicherungs News Kompakt database: key figures for all ~540 German insurance companies (BaFin statistics 2021-2025) and the AVB-Check, which rates the policy wording of several hundred German insurance tariffs with the VNK condition score (0-100). No account, no personal data, no purchases."
+        "release_notes": "Health-related lines removed: the AVB-Check in this plugin no longer covers health, dental, hospital, long-term care, travel health or critical illness tariffs (served via a separate endpoint /chatgpt/mcp). First release: Read-only access to the Versicherungs News Kompakt database: key figures for all ~540 German insurance companies (BaFin statistics 2021-2025) and the AVB-Check, which rates the policy wording of several hundred German insurance tariffs with the VNK condition score (0-100). No account, no personal data, no purchases."
       }
     }
   }

@@ -41,3 +41,7 @@ The app is German-language and covers the German insurance market only. All 26 t
 
 ## Video
 Pflicht: Bildschirmvideo, in dem die 5 positiven Fälle in ChatGPT laufen (App im Entwicklermodus verbunden). Link (z. B. YouTube „nicht gelistet“) hier eintragen: …
+
+## Ablehnung 31.12.2026 und Version 1.0.2
+
+OpenAI hat 1.0.1 mit „Changes required“ zurückgegeben: Gesundheits-Apps werden derzeit nicht zugelassen, der Prüfer nannte den Vergleich von Krankenzusatz-Tarifen. Ab 1.0.2 zeigt `mcp.json` auf `https://mcp.versicherungs-news-kompakt.de/chatgpt/mcp`. Diese Fassung des Servers lässt im AVB-Check die Sparten Zahn, Krankenhaus, ambulant, Krankenvoll, Pflege, Reisekranken, Krankentagegeld und Schwere Krankheiten weg (Liste `GESUNDHEIT` in `mcp/src/index.js` im Hauptrepo). Claude und die Website nutzen weiter `/mcp` mit allen Sparten.
