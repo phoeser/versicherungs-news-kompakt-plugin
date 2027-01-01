@@ -102,7 +102,7 @@
         "commerce_description": "This plugin does not sell products or process payments. It only returns published information about German insurers and insurance terms."
       },
       "publication": {
-        "release_notes": "Health-related lines removed: the AVB-Check in this plugin no longer covers health, dental, hospital, long-term care, travel health or critical illness tariffs (served via a separate endpoint /chatgpt/mcp). First release: Read-only access to the Versicherungs News Kompakt database: key figures for all ~540 German insurance companies (BaFin statistics 2021-2025) and the AVB-Check, which rates the policy wording of several hundred German insurance tariffs with the VNK condition score (0-100). No account, no personal data, no purchases."
+        "release_notes": "Health-related lines removed: the AVB-Check in this plugin no longer covers health, dental, hospital, long-term care, travel health or critical illness tariffs (the MCP server recognises ChatGPT and serves it a version without these lines). First release: Read-only access to the Versicherungs News Kompakt database: key figures for all ~540 German insurance companies (BaFin statistics 2021-2025) and the AVB-Check, which rates the policy wording of several hundred German insurance tariffs with the VNK condition score (0-100). No account, no personal data, no purchases."
       }
     }
   }
